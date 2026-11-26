@@ -88,23 +88,23 @@ You will be asked to provide a complete syntax and semantics (on paper) for the 
 
 ### 4. Implementation plan
 
-2.1. **Tool and language selection.** What tools and languages will you use to develop your project?
+4.1. **Tool and language selection.** What tools and languages will you use to develop your project?
 
-2.2 **Incorporating existing tools.**
+4.2 **Incorporating existing tools.**
 Will your project be developed from scratch, or will it
 require using or interacting with any existing software or already developed code bases?
 If the latter - please describe these and give justification for why you need each existing tool.
 
-2.3. **Architecture of your code.**
+4.3. **Architecture of your code.**
 Lay out an expected architecture for how your tool will work. What component(s) are there and how do they interact? Consider drawing a diagram. This can be tentative at this stage!
 
-2.4. **Development effort.** Which functions, components, or modules will you need to develop to achieve the above components?
+4.4. **Development and development effort.** Which functions, components, or modules will you need to develop to achieve the above components?
 
 - It may help to refer to your architecture diagram from above.
 
 - Is there anything or any additional components or features that are specifically *out of scope* for your project?
 
-2.5. **Challenges.** Do you foresee any challenges coming up during the project? What could go wrong when attempting to build the above components? What do you plan to do if any of these steps becomes difficult?
+4.5. **Challenges.** Do you foresee any challenges coming up during the project? What could go wrong when attempting to build the above components? What do you plan to do if any of these steps becomes difficult?
 
 #### 5. Collaboration plan
 
