@@ -1,32 +1,34 @@
 # ECS 240 Course Review and Final Study Guide
 
-### Lecture 1: Foundations
-
-(-) Means you need to know the definition only,
-and not about it in much detail.
-
 (*) Means it is especially important.
+
+(-) Means you need to know the definition only, and not about the concept in detail.
+
+### Lecture 1: Foundations
 
 - Definition of a programming language (*)
 
-- Syntax = set of valid programs
+- Syntax
+
+    Definition, view as a set of valid programs
 
     Recursive grammars; correspondence with enums
 
     Philosophy: why restrict syntax?
-    Preventing programmer errors
 
     Formal grammars, ambiguous grammars
 
-- Semantics = set of valid behaviors (for those programs)
+- Semantics
 
-    (INPUT, prog, OUTPUT) definition (*)
+    (INPUT, prog, OUTPUT) definition -- view as an oracle or set (*)
 
     How to apply it to real examples
 
     Ambiguous semantics (informal)
 
     Nondeterministic semantics
+
+    Ways to give a semantics, reference interpreters
 
     Ways to state semantics more formally:
         operational -- know rough idea of how this works
@@ -37,9 +39,10 @@ and not about it in much detail.
 
     Definition, why it is useful
 
-    Different reasons for nondeterminism - inherent nondeterminism
-    (like randomness), under-defined behavior to enable compiler
-    optimizations
+    Different reasons for nondeterminism - distinction between
+        + inherent nondeterminism (like randomness)
+        + under-defined behavior to enable compiler optimizations
+        + under-defined behavior to allow future changes to the language
 
     UB - definition, uses, why important (*)
 
@@ -48,15 +51,15 @@ and not about it in much detail.
     Semantic containment! (We didn't look at syntactic extensions)
     S2 ⊆ S1
 
-    Also: program refinement
+    Program refinement
 
 - Interpreters
 
     Definition of interpreter satisfying a semantics (*)
 
-    Definition of a reference interpreter (*)
+    Def of interpreter
 
-    How to define semantics from a reference interpreter
+    Definition of a reference interpreter (*)
 
 - Definition of a lexer and parser (-)
 
@@ -66,7 +69,7 @@ and not about it in much detail.
 
     + Definition of a simulation function f
 
-- Rust: some philosophy
+- Some Rust philosophy/properties
 
     + Explicit is better than implicit
 
@@ -81,8 +84,7 @@ and not about it in much detail.
 
       Compiler vs. interpreter
 
-      Relation between the two,
-      important differences
+      Relation and differences
 
       Definition of compiler correctness (from the HW 1a)
       (M, S, and T)
@@ -95,14 +97,14 @@ and not about it in much detail.
 
     + Motivation: why IRs? (*)
 
-    + Examples of how languages can differ in important ways: e.g.
+    + Examples of how languages can differ in important ways:
       variable mutability, local vs. global scope, availability
       of different types (int vs. bool), fixed-width versus
       unbounded integers
 
-    + Syntactic Sugar (*)
+    + Syntactic Sugar and its use/meaning (*)
 
-    + Platform-specific code (*)
+    + Platform-specific code and its use/meaning (*)
 
     + Perform optimizations/analysis at the mid-level IR level
 
@@ -148,9 +150,10 @@ and not about it in much detail.
 
     Motivation
 
-- General form of a static analysis pass / problem (*)
+    General form of a static analysis pass / problem (*)
 
     Examples:
+
         Interval analysis
         Dead code detection
 
@@ -160,17 +163,25 @@ and not about it in much detail.
 
     Motivation for why this definition
 
+    Examples for interval analysis, dead code detection, constant propagation
+
 - Undecidability and Turing completeness
+
+    + Def of Turing completeness
+
+    + Def of "Decidable"
 
     + Rice's theorem (informal) (*)
 
-    + Compiler full employment theorem (-)
+    + Compiler full employment theorem
 
 - Interval analysis
 
-    Loop-until-fixpoint example for interval analysis
+    Def of the problem
 
-    Finiteness and termination, why it matters
+    Calculation for expressions and programs; loop-until-fixpoint
+
+    Termination: clamping, why it works
 
     Ability to apply to an example program
 
