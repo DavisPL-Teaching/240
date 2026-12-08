@@ -157,6 +157,7 @@
         [0, 3]
         i := i + 1
         ^^^^ what are possible values of i at this point
+
     return i
 
     Analysis: maybe we try running the loop and updating possible intervals

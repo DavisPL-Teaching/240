@@ -1,4 +1,5 @@
-Claim: If S2 is backwards compatible with S1, and a interpreter I2 implements S2, then I2 implements S1.
+Claim:
+    If S2 is backwards compatible with S1, and a interpreter I2 implements S2, then I2 implements S1.
 
 PROOF:
 
@@ -42,3 +43,11 @@ PROOF:
         (INPUT, PROG, OUTPUT) ∈ S1.
 
 QED.
+
+NOTES:
+- See lecture notes - claim is really for any interpreter I1, I2
+    for any semantics S1 and S2.
+
+- I1 and I2 are programs in some metalanguage with semantics M.
+
+- "implements S" = "satisfies S"
